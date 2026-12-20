@@ -1,0 +1,69 @@
+CREATE TABLE pwa_table (
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(150) NOT NULL,
+    description TEXT,
+    category VARCHAR(80),
+    created_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+postgresql://neondb_owner:npg_e8piHMrYL0wy@ep-noisy-sea-aexpfwkt-pooler.c-2.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+
+
+Step 2 – Start backend
+cd backend
+npm install
+npm run dev
+
+Backend:
+
+http://localhost:5000
+
+Step 3 – Start frontend
+
+Open another terminal:
+cd frontend
+npm install
+npm run dev
+
+
+Frontend:
+
+http://localhost:5173
+
+6. Testing instructions
+
+Desktop testing
+
+1. Open http://localhost:5173.
+2. View customer records.
+3. Open /admin.
+4. Login and add a new record.
+5. Verify that the record is saved in NeonDB.
+
+Android testing
+
+1. Deploy the frontend and backend using HTTPS.
+2. Open the frontend URL in Chrome on Android.
+3. Select Install app or Add to Home screen.
+4. Open the installed PWA.
+
+iPhone testing
+
+1. Open the HTTPS frontend URL in Safari.
+2. Tap the Share icon.
+3. Select Add to Home Screen.
+4. Launch the PWA from the home screen.
+
+GIT HUB UPLOAD:
+---------------
+echo "# pwa-demo" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/gvnaresshuser/pwa-demo.git
+git push -u origin main
+
+git remote add origin https://github.com/gvnaresshuser/pwa-demo.git
+git branch -M main
+git push -u origin main
